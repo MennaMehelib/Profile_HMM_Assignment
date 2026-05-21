@@ -1,0 +1,33 @@
+Aligned Sequences:
+
+Seq1 ---acaatg--
+Seq3 ac-acagc---
+Seq2 tcaactatc--
+Seq4 ---agaatc--
+Seq5 a--ccgatc--
+Seq6 -----gatcac
+
+Alignment Matrix:
+
+Pos:   1  2  3  4  5  6  7  8  9 10 11 
+Seq1: -  -  -  a  c  a  a  t  g  -  -  
+Seq3: a  c  -  a  c  a  g  c  -  -  -  
+Seq2: t  c  a  a  c  t  a  t  c  -  -  
+Seq4: -  -  -  a  g  a  a  t  c  -  -  
+Seq5: a  -  -  c  c  g  a  t  c  -  -  
+Seq6: -  -  -  -  -  g  a  t  c  a  c  
+
+Gap Analysis:
+
+ Column    Residues  Gap Count  Gap Fraction Classification
+      1 -,a,t,-,a,-          3          0.50              I
+      2 -,c,c,-,-,-          4          0.67              I
+      3 -,-,a,-,-,-          5          0.83              I
+      4 a,a,a,a,c,-          1          0.17              M
+      5 c,c,c,g,c,-          1          0.17              M
+      6 a,a,t,a,g,g          0          0.00              M
+      7 a,g,a,a,a,a          0          0.00              M
+      8 t,c,t,t,t,t          0          0.00              M
+      9 g,-,c,c,c,c          1          0.17              M
+     10 -,-,-,-,-,a          5          0.83              I
+     11 -,-,-,-,-,c          5          0.83              I
